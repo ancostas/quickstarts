@@ -1,0 +1,12 @@
+[project]
+name = "langsmith-evaluation-quickstart"
+version = "0.1.0"
+description = "Evaluate and compare local Ollama prompts in LangSmith."
+requires-python = ">=3.11"
+dependencies = [
+    "click",
+    "langsmith>=0.17.0",
+    "ollama",
+    "pydantic",
+    "pydantic-settings",
+]
